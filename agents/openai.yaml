@@ -1,0 +1,7 @@
+interface:
+  display_name: "Video Text AS"
+  short_description: "用 Remotion 制作竖屏视频文字动效"
+  default_prompt: "Use $video-text-as to transcribe, design, and render a polished Chinese vertical video with timed subtitles and semantic motion."
+
+policy:
+  allow_implicit_invocation: true

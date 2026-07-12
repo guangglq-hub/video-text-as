@@ -1,0 +1,25 @@
+# User footage, transcripts, renders, QA captures, and local caches
+input/
+output/
+node_modules/
+.DS_Store
+
+# Local Remotion/media files; reusable fonts and SFX are allowlisted below.
+public/*
+!public/fonts/
+!public/fonts/*
+!public/sfx/
+!public/sfx/*
+
+# Generated/local props and temporary render artifacts
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.aiff
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webp
+!public/sfx/*.wav

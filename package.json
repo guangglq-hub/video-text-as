@@ -1,0 +1,34 @@
+{
+  "name": "video-text-as",
+  "version": "2.0.0",
+  "description": "视频文字动效系统 — Remotion",
+  "main": "index.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "kw:check": "node scripts/check-kw.js",
+    "studio": "node scripts/watch-studio-data.js & npx remotion studio; kill %1 2>/dev/null",
+    "studio:sync": "node scripts/sync-studio-data.js",
+    "render": "npx remotion render"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@remotion/animation-utils": "^4.0.462",
+    "@remotion/captions": "^4.0.462",
+    "@remotion/cli": "^4.0.462",
+    "@remotion/fonts": "^4.0.462",
+    "@remotion/layout-utils": "^4.0.462",
+    "@remotion/media": "^4.0.462",
+    "@remotion/transitions": "^4.0.462",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "remotion": "^4.0.462"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^6.0.3"
+  }
+}
